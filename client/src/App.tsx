@@ -10,10 +10,10 @@ import { addDays } from './addDays.js'
 const today = new Date().toISOString().slice(0, 10)
 
 const fakeApplications: Application[] = [
-  { company: 'Acme', role: 'Developer', deadline: addDays(today, 14), status: 'Not started' },
-  { company: 'Northwind', role: 'Software Engineer', deadline: addDays(today, 2), status: 'Not started' },
-  { company: 'Font', role: 'Web Developer', deadline: addDays(today, -6), status: 'Not started' },
-  { company: 'Test', role: 'Frontend Developer', deadline: addDays(today, 1), status: 'Applied' },
+  { company: 'Acme', role: 'Developer', deadline: addDays(today, 14), status: 'Not started', id: '0125' },
+  { company: 'Northwind', role: 'Software Engineer', deadline: addDays(today, 2), status: 'Not started', id: '0234' },
+  { company: 'Font', role: 'Web Developer', deadline: addDays(today, -6), status: 'Not started', id: '0253' },
+  { company: 'Test', role: 'Frontend Developer', deadline: addDays(today, 1), status: 'Applied', id: '0342' },
 ]
 
 function App() {

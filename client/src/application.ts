@@ -8,4 +8,5 @@ export type Application = {
     deadline: string;
     status: ApplicationStatus;
     notes?: string;
+    id: string;
 };

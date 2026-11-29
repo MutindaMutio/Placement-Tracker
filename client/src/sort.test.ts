@@ -3,9 +3,9 @@ import { sortByDeadline } from "./sort.js";
 import type { Application } from "./application.js";
 
 const applications: Application[] = [
-  { company: "Acme", role: "Developer", deadline: "2026-12-04", status: "Applied" },
-  { company: "Devdev", role: "SWE", deadline: "2026-11-20", status: "Applied" },
-  { company: "Tea", role: "Barista", deadline: "2026-11-21", status: "Not started" },
+  { company: "Acme", role: "Developer", deadline: "2026-12-04", status: "Applied", id: "0333" },
+  { company: "Devdev", role: "SWE", deadline: "2026-11-20", status: "Applied", id: "0222" },
+  { company: "Tea", role: "Barista", deadline: "2026-11-21", status: "Not started", id: "0111" },
 ];
 
 test("sortByDeadline orders applications from earliest deadline to latest", () => {

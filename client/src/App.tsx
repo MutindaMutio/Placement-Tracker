@@ -34,7 +34,7 @@ function App() {
           ))}
         </select>
         {sortByDeadline(visible).map((application) => (
-          <ApplicationRow key={application.company} application={application} today={today} onStatusChange={(status) => setApplications(applications.map((a) => (a === application ? { ...a, status } : a)))} />
+          <ApplicationRow key={application.id} application={application} today={today} onStatusChange={(status) => setApplications(applications.map((a) => (a === application ? { ...a, status } : a)))} />
         ))}
       </section>
     </>

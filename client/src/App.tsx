@@ -6,6 +6,7 @@ import { ApplicationRow } from './ApplicationRow.js'
 import { sortByDeadline } from './sort.js'
 import { filterByStatus } from './filter.js'
 import { addDays } from './addDays.js'
+import { AddApplicationForm } from './AddApplicationForm.js'
 
 const today = new Date().toISOString().slice(0, 10)
 
@@ -27,6 +28,7 @@ function App() {
         <div>
           <h1>Placement Tracker</h1>
         </div>
+        <AddApplicationForm />
         <select value={filter} onChange={(event) => setFilter(event.target.value as ApplicationStatus | "All")}>
           <option value="All">All</option>
           {APPLICATION_STATUSES.map((status) => (

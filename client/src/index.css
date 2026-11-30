@@ -1,8 +1,4 @@
 :root {
-  --text: #6b6375;
-  --text-h: #08060d;
-  --bg: #fff;
-
   --sans: 'Instrument Sans', system-ui, 'Segoe UI', Roboto, sans-serif;
   --heading: 'Instrument Sans', system-ui, 'Segoe UI', Roboto, sans-serif;
 
@@ -18,14 +14,6 @@
 
   @media (max-width: 1024px) {
     font-size: 16px;
-  }
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --text: #9ca3af;
-    --text-h: #f3f4f6;
-    --bg: #16171d;
   }
 }
 

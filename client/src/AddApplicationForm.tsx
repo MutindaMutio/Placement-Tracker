@@ -1,15 +1,26 @@
 import { useState } from 'react'
-import type { ApplicationStatus } from './application.js'
+import type { ApplicationStatus, Application } from './application.js'
 import { APPLICATION_STATUSES } from './application.js'
 
-export function AddApplicationForm() {
+type AddApplicationFormProps = {
+  onAdd: (application: Omit<Application, 'id'>) => void
+}
+
+export function AddApplicationForm({ onAdd }: AddApplicationFormProps) {
   const [company, setCompany] = useState<string>('')
   const [role, setRole] = useState<string>('')
   const [deadline, setDeadline] = useState<string>('')
   const [status, setStatus] = useState<ApplicationStatus>('Not started')
 
   return (
-    <form>
+    <form onSubmit={(event) => {
+      event.preventDefault()
+      onAdd({ company, role, deadline, status })
+      setCompany('')
+      setRole('')
+      setDeadline('')
+      setStatus('Not started')
+    }}>
       <label>
         Company
         <input type="text" value={company} onChange={(event) => setCompany(event.target.value)} />
@@ -30,6 +41,7 @@ export function AddApplicationForm() {
           ))}
         </select>
       </label>
+      <button type="submit">Add application</button>
     </form>
   )
 }

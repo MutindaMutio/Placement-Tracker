@@ -22,13 +22,17 @@ function App() {
   const [filter, setFilter] = useState<ApplicationStatus | "All">("All")
   const visible = filter === "All" ? applications : filterByStatus(applications, filter)
 
+  function handleAdd(newApplication: Omit<Application, 'id'>) {
+    setApplications([...applications, { ...newApplication, id: crypto.randomUUID() }])
+  }
+
   return (
     <>
       <section id="center">
         <div>
           <h1>Placement Tracker</h1>
         </div>
-        <AddApplicationForm />
+        <AddApplicationForm onAdd={handleAdd} />
         <select value={filter} onChange={(event) => setFilter(event.target.value as ApplicationStatus | "All")}>
           <option value="All">All</option>
           {APPLICATION_STATUSES.map((status) => (

@@ -30,6 +30,10 @@ select {
 
 .application-row {
   border-bottom: 1px solid var(--border);
+  display: grid;
+  grid-template-columns: 9rem 1fr 7rem;
+  column-gap: 1rem;
+  align-items: center;
 }
 
 .status-pill {

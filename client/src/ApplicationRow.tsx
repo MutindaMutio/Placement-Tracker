@@ -11,7 +11,7 @@ type ApplicationRowProps = {
 export function ApplicationRow({ application, today, onStatusChange }: ApplicationRowProps) {
   const urgency = getUrgency(application, today);
   return (
-    <div>
+    <div className="application-row">
       <select className="status-pill" value={application.status} onChange={(event) => onStatusChange(event.target.value as ApplicationStatus)}>
         {APPLICATION_STATUSES.map((status) => (
           <option key={status} value={status}>{status}</option>

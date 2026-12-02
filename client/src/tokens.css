@@ -3,6 +3,7 @@
   --text-h: #08060d;
   --text-muted: #767676;
   --text-urgent: #b42318;
+  --border: #1e2124;
   --bg: #fff;
 }
 
@@ -12,6 +13,7 @@
     --text-h: #f3f4f6;
     --text-muted: #9ca3af;
     --text-urgent: #ef4444;
+    --border: #e5e7eb;
     --bg: #16171d;
   }
 }

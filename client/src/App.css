@@ -28,6 +28,10 @@ select {
   align-self: flex-start;
 }
 
+.application-row {
+  border-bottom: 1px solid var(--border);
+}
+
 .status-pill {
   display: inline-block;
   border: 1px solid var(--text-h);

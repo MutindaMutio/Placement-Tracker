@@ -36,3 +36,12 @@ test("getUrgency is None when a Not started deadline is 8 days away", () => {
     )
   ).toBe("None");
 });
+
+test("getUrgency is Closing soon when a Not started deadline is today", () => {
+  expect(
+    getUrgency(
+      { company: "Acme", role: "Developer", deadline: "2026-11-16", status: "Not started", id: "0555" },
+      "2026-11-16"
+    )
+  ).toBe("Closing soon");
+});

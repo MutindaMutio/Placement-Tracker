@@ -21,7 +21,7 @@ The app will list them, allow you to add, edit, delete them, filter by status, s
 - Dates use UTC, which can differ from the UK date just after midnight in summer.
 - Each application has a single deadline, so a later deadline such as an online test can't be tracked separately.
 
-**Tests:** 11 passing tests. Run them with `npm test --prefix client`.
+**Tests:** 12 passing tests. Run them with `npm test --prefix client`.
 
 **Planned:**
 

@@ -22,9 +22,11 @@ export function ApplicationRow({ application, today, onStatusChange, onDelete }:
       </select>
       <p>{application.company}, {application.role}</p>
       <p className="deadline" data-urgency={urgency}>{application.deadline}</p>
-      <button onClick={() => setConfirming(true)}>Delete</button>
-      {confirming && <button onClick={onDelete}>Confirm delete</button>}
-      {confirming && <button onClick={() => setConfirming(false)}>Cancel</button>}
+      <div>
+        <button onClick={() => setConfirming(true)}>Delete</button>
+        {confirming && <button onClick={onDelete}>Confirm delete</button>}
+        {confirming && <button onClick={() => setConfirming(false)}>Cancel</button>}
+      </div>
     </div>
   );
 }

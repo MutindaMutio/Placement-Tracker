@@ -26,6 +26,10 @@ function App() {
     setApplications([...applications, { ...newApplication, id: crypto.randomUUID() }])
   }
 
+  function handleDelete(id: string) {
+    setApplications(applications.filter((a) => a.id !== id))
+  }
+
   return (
     <>
       <section id="center">
@@ -40,7 +44,7 @@ function App() {
           ))}
         </select>
         {sortByDeadline(visible).map((application) => (
-          <ApplicationRow key={application.id} application={application} today={today} onStatusChange={(status) => setApplications(applications.map((a) => (a.id === application.id ? { ...a, status } : a)))} />
+          <ApplicationRow key={application.id} application={application} today={today} onStatusChange={(status) => setApplications(applications.map((a) => (a.id === application.id ? { ...a, status } : a)))} onDelete={() => handleDelete(application.id)} />
         ))}
       </section>
     </>

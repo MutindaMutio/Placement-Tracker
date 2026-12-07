@@ -8,6 +8,7 @@ The app will list them, allow you to add, edit, delete them, filter by status, s
 - A React page lists applications, one per row, sorted by deadline.
 - You can filter by status and change an application's status from a dropdown.
 - You can add an application from a form with company, role, deadline and status fields.
+- Any application can be deleted with the delete button on its row.
 - A Not started application is flagged when its deadline is 7 days or fewer away (bold and red) or has passed (strikethrough).
 - The colours are design tokens, with light and dark themes that follow your system setting.
 - There are five tested functions: filter by status, sort by deadline, days left, urgency, and adding days to a date.
@@ -16,7 +17,7 @@ The app will list them, allow you to add, edit, delete them, filter by status, s
 **Limitations:**
 
 - The rows shown are fake demo data, built from today's date.
-- Added applications and status changes are not saved, so a reload resets the list to the demo rows.
+- Added applications, status changes and deletions are not saved, so a reload resets the list to the demo rows.
 - Dates use UTC, which can differ from the UK date just after midnight in summer.
 - Each application has a single deadline, so a later deadline such as an online test can't be tracked separately.
 
@@ -24,7 +25,7 @@ The app will list them, allow you to add, edit, delete them, filter by status, s
 
 **Planned:**
 
-- Editing and deleting applications.
+- Editing applications.
 - Notes for each application, with a box for them on the add form.
 - A back end API.
 - Saving data.

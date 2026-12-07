@@ -17,7 +17,6 @@ The app will list them, allow you to add, edit, delete them, filter by status, s
 
 - The rows shown are fake demo data, built from today's date.
 - Added applications and status changes are not saved, so a reload resets the list to the demo rows.
-- The add form does not check its fields, so an application can be added with a blank company, role or deadline.
 - Dates use UTC, which can differ from the UK date just after midnight in summer.
 - Each application has a single deadline, so a later deadline such as an online test can't be tracked separately.
 
@@ -27,6 +26,5 @@ The app will list them, allow you to add, edit, delete them, filter by status, s
 
 - Editing and deleting applications.
 - Notes for each application, with a box for them on the add form.
-- Checking the add form's fields before an application is added.
 - A back end API.
 - Saving data.

@@ -1,6 +1,7 @@
 import type { Application, ApplicationStatus } from "./application.js";
 import { APPLICATION_STATUSES } from "./application.js";
 import { getUrgency } from "./urgency.js";
+import { useState } from "react";
 
 type ApplicationRowProps = {
   application: Application;
@@ -11,6 +12,7 @@ type ApplicationRowProps = {
 
 export function ApplicationRow({ application, today, onStatusChange, onDelete }: ApplicationRowProps) {
   const urgency = getUrgency(application, today);
+  const [confirming, setConfirming] = useState<boolean>(false);
   return (
     <div className="application-row">
       <select className="status-pill" value={application.status} onChange={(event) => onStatusChange(event.target.value as ApplicationStatus)}>
@@ -20,7 +22,9 @@ export function ApplicationRow({ application, today, onStatusChange, onDelete }:
       </select>
       <p>{application.company}, {application.role}</p>
       <p className="deadline" data-urgency={urgency}>{application.deadline}</p>
-      <button onClick={onDelete}>Delete</button>
+      <button onClick={() => setConfirming(true)}>Delete</button>
+      {confirming && <button onClick={onDelete}>Confirm delete</button>}
+      {confirming && <button onClick={() => setConfirming(false)}>Cancel</button>}
     </div>
   );
 }

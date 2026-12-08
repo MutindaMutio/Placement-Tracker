@@ -49,3 +49,8 @@ form {
   flex-direction: column;
   gap: 8px;
 }
+
+.row-buttons {
+  display: flex;
+  gap: 0.5rem;
+}

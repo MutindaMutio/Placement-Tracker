@@ -5,6 +5,7 @@
   --text-urgent: #b42318;
   --border: #1e2124;
   --bg: #fff;
+  --space-small: 0.5rem;
 }
 
 @media (prefers-color-scheme: dark) {

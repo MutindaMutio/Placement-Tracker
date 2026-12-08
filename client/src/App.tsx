@@ -43,9 +43,11 @@ function App() {
             <option key={status} value={status}>{status}</option>
           ))}
         </select>
-        {sortByDeadline(visible).map((application) => (
-          <ApplicationRow key={application.id} application={application} today={today} onStatusChange={(status) => setApplications(applications.map((a) => (a.id === application.id ? { ...a, status } : a)))} onDelete={() => handleDelete(application.id)} />
-        ))}
+        <div>
+          {sortByDeadline(visible).map((application) => (
+            <ApplicationRow key={application.id} application={application} today={today} onStatusChange={(status) => setApplications(applications.map((a) => (a.id === application.id ? { ...a, status } : a)))} onDelete={() => handleDelete(application.id)} />
+          ))}
+        </div>
       </section>
     </>
   )

@@ -59,4 +59,5 @@ form {
 .row-buttons {
   display: flex;
   gap: var(--space-small);
+  flex-wrap: wrap;
 }
